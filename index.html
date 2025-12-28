@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated background elements (hearts, sparkles, dots, waves) -->
+    <div class="background">
+        <div class="floating-hearts">
+            <span>💖</span><span>💕</span><span>🌸</span><span>✨</span><span>💖</span>
+            <span>💕</span><span>🌸</span><span>✨</span><span>💖</span><span>💕</span>
+        </div>
+        <div class="sparkles">
+            <div class="sparkle"></div><div class="sparkle"></div><div class="sparkle"></div>
+            <div class="sparkle"></div><div class="sparkle"></div><div class="sparkle"></div>
+        </div>
+        <div class="glowing-dots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+            <div class="dot"></div><div class="dot"></div>
+        </div>
+        <div class="soft-waves">
+            <div class="wave"></div><div class="wave"></div><div class="wave"></div>
+        </div>
+    </div>
+
+    <!-- Page 1: Welcome Page -->
+    <section id="page1" class="page active">
+        <div class="content">
+            <h1>Hii Ceriiii 💖</h1>
+            <p>I made something special… just for you ✨</p>
+            <button id="music-toggle" class="cute-button" onclick="toggleMusic()">Cerii play Music 🎵</button>
+            <button class="cute-button" onclick="nextPage(1)">Start the Journey hihi..💕</button>
+        </div>
+    </section>
+
+    <!-- Page 2: 2025 Memories -->
+    <section id="page2" class="page">
+        <div class="content">
+            <h1>Our 2025 🤍</h1>
+            <p>
+2025 became beautiful because of you.  
+Because of the strength in your heart, the kindness in your words, and the gentle way you exist.  
+You have this rare warmth  the kind you feel not just by looking at someone, but by listening to them speak.  
+Every conversation with you felt comforting, every laugh felt lighter, and every moment felt real.
+
+We shared so many memories this year laughing until it hurt, supporting each other quietly, encouraging one another when things felt heavy, and talking endlessly about everything… even cats, which somehow always made our conversations sweeter.  
+Family talks, late messages, small check-ins, and moments that didn’t need words all of it slowly became a beautiful part of my life.
+
+You turned ordinary days into something meaningful just by being you.  
+And for that, for your kindness, your strength, and the way you made this year feel warmer…  
+I’ll always be grateful for 2025, because it had you in it.
+</p>
+            <div class="video-container">
+    <video class="memory-video" autoplay muted loop playsinline>
+        <source src="g1.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    
+</div>
+        
+            <button class="cute-button" onclick="nextPage(2)">Next 💫</button>
+        </div>
+    </section>
+
+    <!-- Page 3: You Are Special -->
+    <section id="page3" class="page">
+        <div class="content">
+            <h1>You’re So Special to Me 🌸</h1>
+<p>
+When I think of you, I don’t think of big moments first
+I think of the calm you bring,  
+the kindness in your voice,  
+and the way even ordinary words feel warm when they come from you.
+
+You’re strong in a quiet way,  
+gentle without trying,  
+and kind in ways that stay long after a conversation ends.  
+Being around you feels like comfort, like understanding without explanation.
+
+Ceri means more to me than just a name.  
+It feels like laughter shared, support given without asking,  
+late talks, silly moments, and all those small memories  
+that somehow became a beautiful part of my life.
+
+You don’t just make moments happier 
+you make them feel real.  
+And in a world that can be loud and heavy,  
+you are one of the softest, brightest parts of mine.
+</p>
+
+
+            <div class="photo-container">
+            <img src="2.png" alt="You 🤍" class="special-photo">
+        </div>
+            <button class="cute-button" onclick="nextPage(3)">Open the Letter Cerii 💖🌸</button>
+        </div>
+    </section>
+
+    <!-- Page 4: New Year 2026 Wish -->
+    <!-- Page 4: Letter Page -->
+<section id="page4" class="page">
+    <div class="content page4-content">
+
+        <!-- Row: Video | Letter | Image -->
+        <div class="page4-row">
+
+            <!-- 🎥 LEFT: Video -->
+            <div class="page4-video">
+                <video autoplay muted loop playsinline>
+                    <source src="g2.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <!-- 💌 CENTER: Letter -->
+            <div class="letter">
+                <span class="stamp">💌</span>
+
+                <h1>My Letter to You, 2026 ✨</h1>
+                <p>
+As we step into 2026,
+
+I just wanted to stop for a moment…  
+and write this only for you.
+
+I wish you happiness that feels peaceful,  
+the kind that stays even on the quiet days.  
+Smiles that come naturally,  
+even when life feels a little heavy.  
+Comfort in your thoughts, warmth in your heart,  
+and dreams that find their way to you, gently and in their own time.
+
+May this new year hold you softly,  
+wrap you in love and light,  
+and remind you again and again 
+how truly special you are.
+
+And…  
+I’ll always be here to cheer you on,  
+to share more memories,  
+and to care for you quietly,  
+from wherever life places me.
+
+-Rohith
+
+</p>
+
+            </div>
+
+            <!-- 🖼️ RIGHT: Image -->
+            <div class="page4-photo">
+                <img src="1.jpg" alt="Always 🤍" class="special-photo">
+            </div>
+
+        </div>
+
+        <!-- Buttons BELOW everything -->
+        <div class="page4-buttons">
+            
+            <button class="cute-button" onclick="nextPage(4)">Continue 💖</button>
+        </div>
+
+    </div>
+</section>
+
+
+
+    <!-- Page 5: Final Page -->
+    <section id="page5" class="page">
+        <div class="content">
+            <h1>Happy New Year 2026 💖</h1>
+            <div class="photo-container">
+            <img src="3.jpg" alt="You 🤍" class="special-photo">
+        </div>
+            <p>No matter what, you’ll always be special to me.Stepping into the new year with extra happiness in our hearts.  
+Once again, Happy New Year 2026 🤍</p>
+
+            <button class="cute-button" onclick="replay()">Replay 💫</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
